@@ -6,8 +6,8 @@
         "repositoryURL": "https://github.com/tadija/AEXML",
         "state": {
           "branch": null,
-          "revision": "dd9206de0717d658daec6a064992894fdab8ae17",
-          "version": "4.7.3"
+          "revision": "a9d755395a009f27fcb3b78461ecfc444787f019",
+          "version": "4.8.0"
         }
       },
       {
@@ -51,8 +51,8 @@
         "repositoryURL": "https://github.com/tuist/XcodeProj.git",
         "state": {
           "branch": null,
-          "revision": "a97494b14b5ba3184b48c050d034c7534356e0ae",
-          "version": "9.17.8"
+          "revision": "87947e73e6a66f0c9b7c36e7840f6a37e2fbf719",
+          "version": "9.17.10"
         }
       }
     ]
